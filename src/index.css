@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=DM+Serif+Display&display=swap');
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 160 20% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 20% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 20% 12%;
+
+    --primary: 152 35% 38%;
+    --primary-foreground: 40 33% 97%;
+
+    --secondary: 36 80% 56%;
+    --secondary-foreground: 160 20% 12%;
+
+    --muted: 40 20% 92%;
+    --muted-foreground: 160 10% 45%;
+
+    --accent: 36 80% 56%;
+    --accent-foreground: 160 20% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 152 35% 38%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 160 20% 12%;
+    --sidebar-foreground: 40 20% 85%;
+    --sidebar-primary: 36 80% 56%;
+    --sidebar-primary-foreground: 160 20% 12%;
+    --sidebar-accent: 160 15% 18%;
+    --sidebar-accent-foreground: 40 20% 85%;
+    --sidebar-border: 160 12% 22%;
+    --sidebar-ring: 152 35% 38%;
+
+    --success: 152 50% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 36 90% 55%;
+    --warning-foreground: 160 20% 12%;
+    --info: 200 60% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --font-heading: 'DM Serif Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 160 20% 8%;
+    --foreground: 40 20% 92%;
+    --card: 160 15% 12%;
+    --card-foreground: 40 20% 92%;
+    --popover: 160 15% 12%;
+    --popover-foreground: 40 20% 92%;
+    --primary: 152 40% 50%;
+    --primary-foreground: 160 20% 8%;
+    --secondary: 36 80% 56%;
+    --secondary-foreground: 160 20% 8%;
+    --muted: 160 12% 18%;
+    --muted-foreground: 40 10% 55%;
+    --accent: 36 80% 56%;
+    --accent-foreground: 160 20% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 160 12% 22%;
+    --input: 160 12% 22%;
+    --ring: 152 40% 50%;
+    --sidebar-background: 160 20% 6%;
+    --sidebar-foreground: 40 20% 85%;
+    --sidebar-primary: 36 80% 56%;
+    --sidebar-primary-foreground: 160 20% 6%;
+    --sidebar-accent: 160 15% 14%;
+    --sidebar-accent-foreground: 40 20% 85%;
+    --sidebar-border: 160 12% 16%;
+    --sidebar-ring: 152 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
